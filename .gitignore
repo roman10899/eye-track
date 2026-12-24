@@ -2,3 +2,4 @@ build/*
 .DS_Store
 Makefile
 external/websocketpp
+.idea/
